@@ -18,8 +18,8 @@ The testing lifecycle documented here covers three phases:
 | Phase | Document | Description |
 |---|---|---|
 | UAT Planning | `UAT_TestPlan_OMA_Portfolio.docx` | Detailed Test Plan covering objectives, scope, approach, risks, schedule, and stakeholder responsibilities |
-| System Integration Test | `SIT_Traceability_Matrix_Portfolio.xlsx` | SIT traceability matrix + 14 test script tabs covering Switchboard navigation and Forms input validation |
-| User Acceptance Test | `UAT_Traceability_Matrix_Portfolio.xlsx` | UAT traceability matrix + 35 test script tabs covering all four business processes |
+| System Integration Test | `OMA_SIT_Traceability_Matrix.xlsx` | SIT traceability matrix + 14 test script tabs covering Switchboard navigation and Forms input validation |
+| User Acceptance Test | `UOMA_UAT_Traceability_Matrix..xlsx` | UAT traceability matrix + 35 test script tabs covering all four business processes |
 
 ---
 
@@ -99,9 +99,9 @@ Each tab contains a full UAT test script with:
 
 This manual testing portfolio complements the following automation framework repositories:
 
-- **[WebUI Selenium Automation Framework](#)** — Python · Selenium WebDriver · Pytest · Page Object Model · Applitools
-- **[Postman API Automation Framework](#)** — Postman · Newman CLI · REST APIs · JavaScript
-- **[Invoice Visual Automation Framework](#)** — Python · Selenium · Pytest · Applitools Eyes · ImageTester
+- **[WebUI Selenium Automation Framework](https://github.com/fiyindide/webUI-selenium-pytest-framework)** — Python · Selenium WebDriver · Pytest · Page Object Model · Applitools
+- **[Postman API Automation Framework](https://github.com/fiyindide/postman-api-automation-framework)** — Postman · Newman CLI · REST APIs · JavaScript
+- **[Invoice Visual Automation Framework](https://github.com/fiyindide/invoice-visual-automation)** — Python · Selenium · Pytest · Applitools Eyes · ImageTester
 
 ---
 
