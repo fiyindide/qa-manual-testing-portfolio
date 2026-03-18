@@ -109,4 +109,4 @@ This manual testing portfolio complements the following automation framework rep
 
 **Fiyinfoluwa Dideoluwa**  
 QA Automation Engineer | Atlanta, GA  
-[LinkedIn](#) · [GitHub](#) · deefiyinfoluwa@gmail.com
+[LinkedIn](https://www.linkedin.com/in/fiyinfoluwa-dideoluwa-87b53a162/) · [GitHub](https://github.com/fiyindide) · deefiyinfoluwa@gmail.com
